@@ -9,8 +9,11 @@ A collection of original homebrew tabletop adventures, one-shots and campaign re
 | Adventure | Style | Players | Level | Duration |
 | --- | --- | --- | --- | --- |
 | [The Hollow Bell](https://madfolio.github.io/the-hollow-bell/) | Folk horror | 3–6 | 3 | One evening |
+| [Gold for the Grave](https://madfolio.github.io/gold-for-the-grave/) | Undead pirate raid · timed action | 3–6 | 4 | 2-hour mission |
 
 [The Hollow Bell repository](https://github.com/madfolio/the-hollow-bell) — full adventure sources and DM material; contains spoilers.
+
+[Gold for the Grave repository](https://github.com/madfolio/gold-for-the-grave) — full adventure sources, printable character sheets, and DM materials; contains spoilers.
 
 ## How to add another adventure
 
